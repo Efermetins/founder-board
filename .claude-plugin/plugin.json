@@ -1,0 +1,9 @@
+{
+  "name": "founder-board",
+  "description": "A five-member AI board (Hormozi, Thiel, Jobs, Paul Graham, Bezos lenses) that pressure-tests a business idea: scores, kill risks and a FUND / PASS vote.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Efe Ermetinler"
+  },
+  "license": "MIT"
+}
