@@ -7,7 +7,7 @@
     {
       "name": "founder-board",
       "source": "./",
-      "description": "A five-member AI board (Hormozi, Thiel, Jobs, Paul Graham, Bezos lenses) that pressure-tests a business idea: scores, kill risks and a FUND / PASS vote."
+      "description": "Two AI skills that test a business idea before launch: a five-member founder board (Hormozi, Thiel, Jobs, Paul Graham, Bezos lenses) and a consumer panel of 100 simulated buyers."
     }
   ]
 }
